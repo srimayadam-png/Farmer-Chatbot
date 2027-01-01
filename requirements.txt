@@ -8,4 +8,4 @@ langchain-text-splitters
 langchain-google-genai
 langchain-core
 faiss-cpu
-fastembed>=0.2.0
+fastembed==0.2.0
